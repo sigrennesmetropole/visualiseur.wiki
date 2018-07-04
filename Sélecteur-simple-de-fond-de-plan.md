@@ -4,10 +4,10 @@ Un bouton permet de sélectionner rapidement un fond de plan parmi plusieurs fon
 ## Pré-requis 
 * La carte est affichée
 
-## Action utilisateur
+## Action initiale de l'utilisateur
 Sur le "bouton" sélection de fond plan, clic souris gauche ou pointage tactile sur l'objet
 
-## Traitement
+## Traitements
 * affichage dynamique des imagettes des fonds de plan disponibles
 * choix d'un fond plan par clic sur une imagette
 
