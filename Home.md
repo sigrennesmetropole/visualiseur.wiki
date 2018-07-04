@@ -1,3 +1,5 @@
 # Spécifications fonctionnelles
-## [[fiche extension (modèle)]]
-## [[Extension Fiche attributaire (consultation)]]
+## Extensions
+### [[fiche extension (modèle)]]
+### [[Fiche attributaire (consultation)]]
+### [[Sélecteur simple de fond de plan]]
