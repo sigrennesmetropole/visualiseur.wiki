@@ -12,6 +12,7 @@ Les autres fonctionalités sont fournies par des addons (a traiter sur des pages
   * Recharger la couche/Refresh auto (#45)
   * Interrogation ponctuelle avec infobulle (#10)
   * Interrogation plus avancée avec table attributaire (#54)
+  * Ajouter/supprimer des couches (#16, #59, #60, #61 - si débrayé, on force l'utilisateur a utiliser la liste de couches de la carte)
 
 On veut que la liste soit arborescente ? A voir comment le concept se mappe sur la  liste de couches du framework carto...
 
