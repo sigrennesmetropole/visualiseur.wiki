@@ -1,0 +1,17 @@
+# Mapstore2
+* https://dev.mapstore2.geo-solutions.it/mapstore/#/
+* https://github.com/geosolutions-it/MapStore2
+## communauté
+* https://groups.google.com/forum/#!forum/mapstore-developers
+* https://groups.google.com/forum/#!forum/mapstore-users
+## demo
+https://mapstore2.geo-solutions.it/mapstore/#/viewer/leaflet/3385
+# Geomapfish2
+* http://geomapfish.org/
+## communauté
+* http://geomapfish.org/community & https://groups.google.com/forum/#!forum/geomapfish
+## demo
+* https://geomapfish-demo.camptocamp.com/2.3/?lang=en
+# Boundless server/ composer
+* https://suite.boundlessgeo.com/docs/latest/webmaps/composer/index.html#webmaps-composer
+* https://github.com/boundlessgeo/composer
