@@ -22,7 +22,7 @@ Extension montrant la liste des couches pour ajouter le controleur utilisateur
 
 ## Traitements
 
-Analyse des capacités du service, recherche des <dimension> et des <extent>/range correspondants.
+Analyse des capacités du service, recherche des dimension et des extent/range correspondants.
 
 Exemple de service: http://wms.craig.fr/ortho?service=wms&request=getcapabilities&version=1.3.0
 ```
