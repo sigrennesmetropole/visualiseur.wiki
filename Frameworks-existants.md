@@ -15,3 +15,4 @@ https://mapstore2.geo-solutions.it/mapstore/#/viewer/leaflet/3385
 # Boundless server/ composer
 * https://suite.boundlessgeo.com/docs/latest/webmaps/composer/index.html#webmaps-composer
 * https://github.com/boundlessgeo/composer
+* pas beaucoup de dev/communauté ? opengeo suite pareil ?
