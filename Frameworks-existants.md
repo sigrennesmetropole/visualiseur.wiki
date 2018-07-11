@@ -6,6 +6,10 @@
 * https://groups.google.com/forum/#!forum/mapstore-users
 ## demo
 https://mapstore2.geo-solutions.it/mapstore/#/viewer/leaflet/3385
+# lizmap
+* https://docs.3liz.com/fr/ & https://www.3liz.com/lizmap.html
+* https://github.com/3liz/lizmap-web-client & https://github.com/3liz/lizmap-plugin
+* pas de liste de diffusion, forums sig ?
 # Geomapfish2
 * http://geomapfish.org/
 ## communauté
