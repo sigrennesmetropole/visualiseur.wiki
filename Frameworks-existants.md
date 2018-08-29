@@ -20,3 +20,10 @@ https://mapstore2.geo-solutions.it/mapstore/#/viewer/leaflet/3385
 * https://suite.boundlessgeo.com/docs/latest/webmaps/composer/index.html#webmaps-composer
 * https://github.com/boundlessgeo/composer
 * pas beaucoup de dev/communauté ? opengeo suite pareil ?
+
+# SHOGUN/ Terrestris
+* https://www.terrestris.de/en/shogun/
+## info architecture (DE)
+* https://www.terrestris.de/shogun-architektur/
+## depot
+* https://github.com/terrestris/shogun2
