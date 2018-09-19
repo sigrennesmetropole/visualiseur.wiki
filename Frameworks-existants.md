@@ -27,3 +27,11 @@ https://mapstore2.geo-solutions.it/mapstore/#/viewer/leaflet/3385
 * https://www.terrestris.de/shogun-architektur/
 ## depot
 * https://github.com/terrestris/shogun2
+
+# OSKARI (origine Finlande)
+* http://www.oskari.org/
+## info  
+* Vue lors de la conférence INSPIRE à Anvers
+* Support de WFS3 prochainement
+## depot
+* https://github.com/oskariorg/
